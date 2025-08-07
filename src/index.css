@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme{
+  /* Colors */
+  --color-gray-dark: #454545;
+  --color-gray-minor: #8B9CA0;
+  --color-gray-light: #ccc;
+  --color-blue-light: #A7DBD8;
+  --color-blue-dark: #062E4C;
+  --color-red-light: #FFA5A5;
+  --color-red-dark: #4C0606;
+  --color-bg: #fff;
+
+  /* Height and Spacing */
+  --height-form-element: 38px;
+  --spacing-small: 4px;
+  --spacing-medium: 8px;
+  --spacing-large: 16px;
+
+  /* Font Size */
+  --font-size-base: 12px;
+
+  /* Box Shadow */
+  --shadow-card:rgba(0, 0, 0, 0.24) 0px 3px 8px; 
+}
+
